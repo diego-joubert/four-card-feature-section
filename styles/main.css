@@ -72,7 +72,7 @@ header {
     padding: 2rem;
     border-radius: 0.5rem;
     background: var(--card-bg);
-    box-shadow: 0 20px 15px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
 }
 
 .card__heading {
@@ -106,4 +106,15 @@ header {
     text-align: center;
     font-weight: 600;
     margin: 0.5rem;
+}
+
+@media (max-width: 768px) {
+    .card-container {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .column {
+        align-items: center;
+    }
 }
