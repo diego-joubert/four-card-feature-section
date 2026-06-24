@@ -1,0 +1,19 @@
+/* RESET */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* VARIABLES */
+
+:root {
+    --body-bg: #f8f8f8;
+    --card-bg: hsl(0, 0%, 100%);
+    --text-color: hsl(234, 12%, 34%);
+    --card-red: hsl(0, 78%, 62%);
+    --card-cyan: hsl(180, 62%, 55%);
+    --card-blue: hsl(212, 86%, 64%);
+    --card-orange: hsl(34, 97%, 64%);
+}
