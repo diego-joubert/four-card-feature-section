@@ -17,3 +17,76 @@
     --card-blue: hsl(212, 86%, 64%);
     --card-orange: hsl(34, 97%, 64%);
 }
+
+body {
+    font-family: Poppins, "Segoe UI", sans-serif;
+    background-color: var(--body-bg);
+    color: var(--text-color);
+    padding: 2rem;
+}
+
+body p {
+    font-size: 15px;
+}
+
+header {
+    text-align: center;
+}
+
+.header__heading {
+    font-size: 2rem;
+}
+
+.header__heading .header__heading--no-bold {
+    font-weight: 200;
+}
+
+.card-container {
+    margin: 2.5rem auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.card {
+    position: relative;
+    width: 90%;
+    max-width: 350px;
+    height: 250px;
+    padding: 2rem;
+    border-radius: 0.5rem;
+    background: var(--card-bg);
+    box-shadow: 0 30px 20px rgba(0, 0, 0, 0.3);
+}
+
+.card__heading {
+    font-size: 1.2rem;
+    margin-bottom: 0.25rem;
+}
+
+.card__icon {
+    position: absolute;
+    bottom: 2rem;
+    right: 2rem;
+}
+
+.left .card {
+    border-top: 4px solid var(--card-cyan);
+}
+
+.mid .card:nth-child(1) {
+    border-top: 4px solid var(--card-red);
+}
+
+.mid .card:nth-child(2) {
+    border-top: 4px solid var(--card-orange);
+}
+
+.right .card {
+    border-top: 4px solid var(--card-blue);
+}
+
+.attribution {
+    text-align: center;
+    font-weight: 600;
+    margin: 0.5rem;
+}
