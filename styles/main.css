@@ -35,6 +35,7 @@ header {
 
 .header__heading {
     font-size: 2rem;
+    margin-bottom: 1rem;
 }
 
 .header__heading .header__heading--no-bold {
@@ -44,7 +45,23 @@ header {
 .card-container {
     margin: 2.5rem auto;
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 400px 1fr;
+}
+
+.column {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2.5rem;
+}
+
+.left {
+    align-items: flex-end;
+}
+
+.right {
+    align-items: flex-start;
 }
 
 .card {
@@ -55,7 +72,7 @@ header {
     padding: 2rem;
     border-radius: 0.5rem;
     background: var(--card-bg);
-    box-shadow: 0 30px 20px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 20px 15px rgba(0, 0, 0, 0.3);
 }
 
 .card__heading {
